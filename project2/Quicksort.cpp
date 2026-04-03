@@ -1,7 +1,7 @@
 #include <iostream>
 #include <queue>
 using namespace std;
-
+//非递归实现快速排序，使用队列存储待排序区间的头尾
 int main()
 {
     int n;
